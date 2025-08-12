@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人作品集</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div class = 'video-background'>
+    <video  preload="auto" src="asset/videos/wave_recoded.mp4" mute loop autoplay playsinline type="video/mp4"></video>
+    </div>
+
+    <div class="container">
+
+        <!-- 首页 -->
+        <section id="home" class="page active">
+            <div class="intro-content">
+                <h1>We do our best to help creative digital idea grow into truth</h1>
+                <br>
+                <h2 class="logo">YANGAN</h2>
+                <br>
+                <div class="section-title">INTRODUCTION</div>
+                <p class="intro-text">
+                    Yangan was a lighting lover and interested in multi-media expression in storystelling. She has an combination background of architecture and lighting design during her education in school.
+She is currently a lighting designer and multiple media engineer using 3d modelling software, Touchdesigner, UE, Kinect and other sensors to code interesting interactive art installation and animation.
+And feel free to contact with her to bring you inspiriation come into real life art installation.
+<br>杨安热爱灯光，并且一直喜欢多媒体叙述。建筑学本科毕业后，她在伦敦大学学院建筑学院学习照明，她对空间和光有了有趣的认识。她现在是一个照明设计师，同时也正用UE, Touchdesigner, 3d 建模软件和各种传感器去编程实现有趣的互动装置与动画。同时会用javascript 和three js 制作轻量级的网页交互页面。
+同时她也在学习机器人和传感器硬件装置制作。如果你有好的主意想要实现，欢迎联系我，我愿意全心帮助你实现有趣的想法。
+                </p>
+                
+                <div class="down-arrow">
+                    <i class="fas fa-arrow-down"></i>
+                </div>
+            </div>
+        </section>
+
+        <!-- 作品列表页 -->
+        <section id="works-list" class="page">
+
+            <h2 class="section-title">RECENT WORK</h2>
+            
+
+            <div class="works-grid">
+                <div class="work-item" data-work="1">
+                    <div class="work-img" >
+                        <img src = "asset/img/Group 1.png" alt = "心流鱼群">
+                    </div>
+                    <div class="work-title">心流鱼群</div>
+                </div>
+                
+                <div class="work-item" data-work="2">
+                   <div class="work-img" >
+                        <img src = "asset/img/Group 5.png" alt = "Interactive flow">
+                    </div>
+                    <div class="work-title">Interactive flow</div>
+                </div>
+                
+                <div class="work-item" data-work="3">
+                    <div class="work-img" >
+                        <img src = "asset/img/Group 6.png" alt="Rain">
+                    </div>
+                    <div class="work-title">Rain</div>
+                </div>
+                
+                <div class="work-item" data-work="4">
+                    <div class="work-img" >
+                        <img src = "asset/img/Group 4.png" alt="Free Hand Drawing">
+                    </div>
+
+                    <div class="work-title">Free Hand Drawing</div>
+                </div>
+                
+            </div>
+        </section>
+ 
+
+    <!-- 新增：作品详情页 -->
+    <section id="work-detail" class="page">
+            <div class="detail-header">
+                <h1 class="work-name" id="detail-title"></h1>
+                <button class="btn back-btn"><i class="fas fa-arrow-left"></i> 返回作品集</button>
+            </div>
+            
+            <div class="video-container">
+                <video preload="auto" id="main-video" autoplay muted loop controls> </video>
+            </div>
+            
+            <div class="creation-section">
+                <h2 class="creation-title">创作过程</h2>
+                <div preload="auto" class="gallery-container">
+                    <div class="gallery-nav left">
+                        <i class="fas fa-chevron-left"></i>
+                    </div>
+                    
+                    <div class="gallery-slide" id="current-slide">
+                        <!-- 画廊内容动态加载 -->
+                    </div>
+                    
+                    <div class="gallery-nav right">
+                        <i class="fas fa-chevron-right"></i>
+                    </div>
+                    
+                    <div class="gallery-indicators" id="indicators">
+                        <!-- 指示器动态生成 -->
+                    </div>
+                </div>
+                
+                <div class="creation-text">
+                    <p id="creation-description"></p>
+                </div>
+            </div>
+    </section>
+
+    <!-- 新增：个人介绍页 -->
+    <section id="about" class="page">
+        <div class="resume-container">
+            <h1 class="resume-title">个人简历</h1>
+            
+            <div class="resume-content">
+                <!-- 个人信息 -->
+                <div class="resume-section">
+                    <h2><i class="fas fa-user"></i> 个人信息</h2>
+                    <ul>
+                        <li><strong>姓名：</strong>夏杨安</li>
+                        <li><strong>联系方式：</strong>15528550695</li>
+                        <li><strong>求职意向：</strong>UE灯光设计师 / 跨媒体装置设计师</li>
+                        <li><strong>期望城市：</strong>上海 广州 深圳 厦门 可远程工作</li>
+                        <li><strong>期望薪资：</strong>面谈</li>
+
+                    </ul>
+                </div>
+                
+                <!-- 个人优势 -->
+                <div class="resume-section">
+                    <h2><i class="fas fa-star"></i> 个人优势</h2>
+                    <ol>
+                        <li>灯光叙事：专注照明设计的情感表达与科技融合，擅长通过光环境构建空间叙事</li>
+                        <li>数字媒体跨界能力：结合TouchDesigner、UE5蓝图开发、Python编程，实现灯光与互动装置的跨媒体创作</li>
+                        <li>全流程设计经验：覆盖方案设计（概念→效果图→预算）至落地验证（灯具选型、照度计算、工程协调）</li>
+                        <li>高效技术适配：熟练应用Blender、Rhino等3D工具及Dialux专业照明计算软件</li>
+                    </ol>
+                </div>
+                
+                <!-- 工作经历 -->
+                <div class="resume-section">
+                    <h2><i class="fas fa-briefcase"></i> 工作经历</h2>
+                     <div class="experience-item">
+                    <div class="company">上海艾特照明设计有限公司</div>
+                    <div class="position"><i class="fas fa-user-tie"></i> 照明设计师</div>
+                    <div class="date">2024.09-至今</div>
+                    <p>领域：文旅展陈、酒店住宅室内照明设计</p>
+                     <ul>
+                       <li>完成了书信主题的沉浸式主题展厅灯光方案深化及落地；融合UE5实时渲染完成东游宫渲染图。</li>
+                    </ul>
+                
+                <div class="experience-item">
+                    <div class="company">上海瑞逸环境设计有限公司</div>
+                    <div class="position"><i class="fas fa-user-tie"></i> 照明设计师</div>
+                    <div class="date">2024.06-2024.08</div>
+                    <p>核心项目：</p>
+                    <ul>
+                        <li>国际光影节竞赛方案《拥抱》：完成光影装置效果设计、结构适配及成本预算</li>
+                        <li>徐家汇公园疗愈装置：辅助设计声光互动系统，提升公共空间情感体验</li>
+                    </ul>
+                </div>
+
+                <div class="experience-item">
+                    <div class="company">北京光石普罗照明设计有限公司</div>
+                    <div class="position"><i class="fas fa-user-tie"></i> 照明设计助理</div>
+                    <div class="date">2023.11-2024.04</div>
+                    <p>重点项目：</p>
+                    <ul>
+                        <li>杨黎明画室定制灯光：通过精准照度计算与灯具选型，打造艺术家认可的光环境方案，提升作品展示效果</li>
+                        <li>华邑酒店/科学城景观：参与室内外照明设计，优化节能指标与视觉舒适度</li>
+                    </ul>
+                </div>
+                
+                <div class="experience-item">
+                    <div class="company">CBG Light Perceptions Limited（英国牛津）</div>
+                    <div class="position"><i class="fas fa-user-tie"></i> 照明设计师</div>
+                    <div class="date">2022.05-2023.08</div>
+                    <p>突破性成果：</p>
+                    <ul>
+                        <li>主持教堂博物馆照明工程，通过Excel数据管理及照明计算工具验证方案合理性，缩短调试周期30%</li>
+                        <li>辅助团队完成历史建筑灯光改造标准流程</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- 项目经历 -->
+            <div class="resume-section">
+                <h2><i class="fas fa-project-diagram"></i> 关键项目经历</h2>
+                
+                <div class="project-item">
+                    <div class="project-name">艺术历史餐厅改造（Draper's Hall·英国）</div>
+                    <div class="role"><i class="fas fa-star"></i> 主案设计师</div>
+                    <div class="date">2022.10-2023.08</div>
+                    <div class="outcome">
+                        完成二期空间照明改造方案，结合文物保护需求设计可调光谱系统，通过勘察报告获业主采纳
+                    </div>
+                </div>
+            </div>
+                
+
+                
+                <!-- 教育背景 -->
+                <div class="resume-section">
+                <h2><i class="fas fa-graduation-cap"></i> 教育背景</h2>
+                
+                <div class="education-item">
+                    <div class="school">伦敦大学学院（UCL）</div>
+                    <div class="degree"><i class="fas fa-book"></i> 光源与照明硕士</div>
+                    <div class="date">2022-2023</div>
+                    <div class="highlight">
+                        亮点：QS建筑学全球第1学院；自学机器学习/Python强化技术跨界能力；精通方案汇报策略
+                    </div>
+                </div>
+                
+                <div class="education-item">
+                    <div class="school">西交利物浦大学 & 英国利物浦大学</div>
+                    <div class="degree"><i class="fas fa-book"></i> 建筑学学士</div>
+                    <div class="date">2017-2021</div>
+                    <p>能力认证：项目进度管理、跨文化团队协作（中英双学位背景）</p>
+                </div>
+            </div><div class="resume-section">
+                <h2><i class="fas fa-graduation-cap"></i> 教育背景</h2>
+                
+                <div class="education-item">
+                    <div class="school">伦敦大学学院（UCL）</div>
+                    <div class="degree"><i class="fas fa-book"></i> 光源与照明硕士</div>
+                    <div class="date">2022-2023</div>
+                    <div class="highlight">
+                        亮点：QS建筑学全球第1学院；自学机器学习/Python强化技术跨界能力；精通方案汇报策略
+                    </div>
+                </div>
+                
+                <div class="education-item">
+                    <div class="school">西交利物浦大学 & 英国利物浦大学</div>
+                    <div class="degree"><i class="fas fa-book"></i> 建筑学学士</div>
+                    <div class="date">2017-2021</div>
+                    <p>能力认证：项目进度管理、跨文化团队协作（中英双学位背景）</p>
+                </div>
+
+                    </div>
+                </div>
+                
+>
+            </div>
+                
+           <!-- 技能证书 -->
+            <div class="resume-section">
+                <h2><i class="fas fa-certificate"></i> 技能证书</h2>
+                
+                <div class="skills-grid">
+                    <div class="skills-category">
+                        <h3>设计工具</h3>
+                        <ul class="skills-list">
+                            <li><i class="fas fa-pen-ruler"></i> Blender</li>
+                            <li><i class="fas fa-pen-ruler"></i> Rhino</li>
+                            <li><i class="fas fa-pen-ruler"></i> SketchUp</li>
+                            <li><i class="fas fa-pen-ruler"></i> AutoCAD</li>
+                            <li><i class="fas fa-pen-ruler"></i> 3ds Max</li>
+                            <li><i class="fas fa-pen-ruler"></i> Dialux（专业照明计算）</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="skills-category">
+                        <h3>编程/媒体</h3>
+                        <ul class="skills-list">
+                            <li><i class="fas fa-code"></i> Python</li>
+                            <li><i class="fas fa-code"></i> C#</li>
+                            <li><i class="fas fa-code"></i> TouchDesigner</li>
+                            <li><i class="fas fa-code"></i> UE5蓝图开发</li>
+                            <li><i class="fas fa-code"></i> Adobe Illustrator</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="skills-category">
+                        <h3>办公/语言</h3>
+                        <ul class="skills-list">
+                            <li><i class="fas fa-file-excel"></i> Excel（数据管理）</li>
+                            <li><i class="fas fa-file-word"></i> Microsoft套件</li>
+                            <li><i class="fas fa-language"></i> 雅思7.0（流利英文工作能力）</li>
+                        </ul>
+                    </div>
+            
+            <button class="btn close-resume"><i class="fas fa-times"></i> 关闭简历</button>
+        </div>
+    </section>
+
+    <!-- ... 保持原有作品列表和详情页不变 ... -->
+
+    <!-- 底部导航 -->
+    <div class="bottom-nav">
+        <!-- ... 保持原有导航项不变 ... -->
+        <!-- 新增：关于导航项 -->
+        <div class="nav-item" data-page="about">
+            <i class="fas fa-user"></i>
+            <span>个人介绍</span>
+        </div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+
+
+</html>

@@ -1,0 +1,1 @@
+ffmpeg -i "C:\Users\18386\Desktop\software\web design for everybody\asset2\wave.mp4" -c:v libx264 -crf 23 -preset veryfast -c:a aac -b:a 128k -movflags +faststart "C:\Users\18386\Desktop\software\web design for everybody\asset2\wave_recoded.mp4"
